@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Project | AI Study Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="about">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-inner">
+        <a class="brand sidebar-brand" href="dashboard.html"><span class="brand-bot">AI</span><span><strong>AI Study<br>Assistant</strong></span></a>
+        <nav class="side-nav" aria-label="Main navigation">
+          <a class="nav-link" href="dashboard.html" data-nav="dashboard"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg></span>Dashboard</a>
+          <a class="nav-link" href="ask-ai.html" data-nav="ask"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/><path d="M8 10h8M8 14h5"/></svg></span>Ask AI</a>
+          <a class="nav-link" href="quiz-generator.html" data-nav="quiz"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M9 11h6M9 15h3"/><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6"/></svg></span>Quiz Generator</a>
+          <a class="nav-link" href="history.html" data-nav="history"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v6h6"/><path d="M12 7v6l4 2"/></svg></span>History</a>
+          <a class="nav-link" href="bookmarks.html" data-nav="bookmarks"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></span>Bookmarks</a>
+          <a class="nav-link" href="about.html" data-nav="about"><span class="nav-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 17v-5"/><path d="M12 8h.01"/></svg></span>About Project</a>
+        </nav>
+        <button class="logout-button" type="button" data-action="logout"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M10 17 5 12l5-5"/><path d="M5 12h12"/><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/></svg></span>Logout</button>
+      </div>
+    </aside>
+    <section class="main-area">
+      <header class="topbar">
+        <button class="icon-button menu-toggle" type="button" data-action="menu" aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+        <form class="search-box global-search" role="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg><input type="search" name="q" placeholder="Search anything..."></form>
+        <button class="profile-button" type="button" data-action="profile" aria-label="Student profile"><span>JS</span></button>
+        <div class="profile-popover" id="profilePopover"><strong>Student Profile</strong><span>student@study.ai</span><button type="button" data-action="profile-close">Close</button></div>
+      </header>
+      <main class="content-area">
+        <div class="about-grid">
+          <div class="about-copy">
+            <img class="about-robot" src="images/about-robot.svg" alt="Robot assistant with learning icons">
+            <h1>AI Study Assistant</h1>
+            <p class="lead">Your Smart Learning Companion</p>
+            <p>AI Study Assistant is a Mini ChatGPT-like application that helps students ask academic questions and get instant AI-powered answers. It also provides quiz generation to test and improve knowledge on any topic.</p>
+            <a class="primary-link" href="dashboard.html">Back to Dashboard</a>
+          </div>
+          <article class="feature-card">
+            <h2>Features</h2>
+            <ul class="check-list">
+              <li>Ask any question and get instant answer</li>
+              <li>Generate quizzes on any topic</li>
+              <li>View history of your questions</li>
+              <li>Bookmark important answers</li>
+              <li>User-friendly and modern interface</li>
+            </ul>
+          </article>
+          <article class="tech-card">
+            <h2>Technologies Used</h2>
+            <ul class="tech-list">
+              <li><span class="tech html">5</span>HTML</li>
+              <li><span class="tech css">3</span>CSS</li>
+              <li><span class="tech js">JS</span>JavaScript</li>
+              <li><span class="tech py">Py</span>Python</li>
+              <li><span class="tech db">DB</span>MySQL</li>
+              <li><span class="tech api">AI</span>OpenAI API</li>
+            </ul>
+          </article>
+        </div>
+      </main>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

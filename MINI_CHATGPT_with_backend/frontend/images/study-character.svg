@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" role="img" aria-labelledby="title">
+  <title id="title">Student using laptop</title>
+  <defs>
+    <linearGradient id="hoodie" x1="0" x2="1">
+      <stop stop-color="#7d64ff"/>
+      <stop offset="1" stop-color="#4326d9"/>
+    </linearGradient>
+  </defs>
+  <path d="M152 42c18-13 47-3 55 22 9 27-4 60-27 74-22 14-62 12-76-12-18-31 18-64 48-84z" fill="#ece8ff"/>
+  <circle cx="153" cy="49" r="28" fill="#ffd1b2"/>
+  <path d="M126 51c4-29 40-39 60-18-6 1-12 0-18-4-3 12-24 20-42 22z" fill="#111827"/>
+  <path d="M119 82c19-21 62-22 83 4 10 13 12 35 9 61H106c-4-28 0-51 13-65z" fill="url(#hoodie)"/>
+  <path d="M146 84c7 9 18 9 27 0" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <rect x="18" y="98" width="118" height="56" rx="8" fill="#111827"/>
+  <path d="M18 146h210" stroke="#111827" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="76" cy="126" r="8" fill="#6D4AFF"/>
+</svg>

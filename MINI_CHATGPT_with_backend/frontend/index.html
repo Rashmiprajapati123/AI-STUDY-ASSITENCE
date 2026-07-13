@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | AI Study Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="login">
+  <main class="login-screen">
+    <section class="login-visual" aria-label="AI Study Assistant introduction">
+      <a class="brand brand-large" href="index.html" aria-label="AI Study Assistant">
+        <span class="brand-bot">AI</span>
+        <span>
+          <strong>AI Study Assistant</strong>
+          <small>Your Smart Learning Companion</small>
+        </span>
+      </a>
+      <img class="hero-robot" src="images/login-robot.svg" alt="Friendly robot studying with books">
+      <div class="quote-card">
+        <p>"Ask, Learn, Understand"</p>
+        <strong>Your success is our mission.</strong>
+      </div>
+    </section>
+
+    <section class="login-card" aria-label="Login form">
+      <div class="mobile-brand">
+        <span class="brand-bot">AI</span>
+        <strong>AI Study Assistant</strong>
+      </div>
+      <h1>Welcome Back!</h1>
+      <p>Login to continue your learning journey</p>
+      <form id="loginForm" novalidate>
+        <label class="field">
+          <span class="field-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="7" r="4"/></svg>
+          </span>
+          <input id="username" type="text" autocomplete="username" placeholder="Username" required>
+        </label>
+
+        <label class="field">
+          <span class="field-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+          </span>
+          <input id="password" type="password" autocomplete="current-password" placeholder="Password" required>
+          <button id="togglePassword" class="field-action" type="button" aria-label="Show password">
+            <svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+          </button>
+        </label>
+
+        <div class="login-options">
+          <label class="check-row">
+            <input type="checkbox" id="rememberMe">
+            <span>Remember Me</span>
+          </label>
+          <button id="forgotPassword" class="link-button" type="button">Forgot Password?</button>
+        </div>
+
+        <p id="loginMessage" class="form-message" role="status" aria-live="polite"></p>
+        <button class="primary-button" type="submit">Login</button>
+      </form>
+      <p class="signup-copy">Don't have an account? <button id="signUpButton" class="link-button strong" type="button">Sign Up</button></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

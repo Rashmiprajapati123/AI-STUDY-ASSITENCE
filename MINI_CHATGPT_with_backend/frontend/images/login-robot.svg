@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" role="img" aria-labelledby="title desc">
+  <title id="title">Robot studying with books</title>
+  <desc id="desc">A friendly purple and blue robot reading a book beside a stack of books.</desc>
+  <defs>
+    <linearGradient id="body" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d8d1ff"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0" x2="1">
+      <stop stop-color="#7d64ff"/>
+      <stop offset="1" stop-color="#3f25d3"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="24" stdDeviation="20" flood-color="#6D4AFF" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <ellipse cx="322" cy="476" rx="236" ry="30" fill="#dcd8ff"/>
+  <g filter="url(#shadow)">
+    <path d="M244 240h156c48 0 86 39 86 86v82H158v-82c0-47 39-86 86-86z" fill="url(#body)"/>
+    <rect x="216" y="92" width="212" height="140" rx="55" fill="#111827"/>
+    <rect x="248" y="126" width="148" height="68" rx="32" fill="#142b63"/>
+    <circle cx="286" cy="160" r="14" fill="#33d6ff"/>
+    <circle cx="358" cy="160" r="14" fill="#33d6ff"/>
+    <path d="M308 192c16 9 33 9 49 0" stroke="#33d6ff" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <rect x="186" y="132" width="30" height="70" rx="15" fill="url(#purple)"/>
+    <rect x="428" y="132" width="30" height="70" rx="15" fill="url(#purple)"/>
+    <path d="M184 166c-32 6-54 34-49 69" stroke="#6D4AFF" stroke-width="20" stroke-linecap="round" fill="none"/>
+    <path d="M459 166c32 6 54 34 49 69" stroke="#6D4AFF" stroke-width="20" stroke-linecap="round" fill="none"/>
+    <circle cx="322" cy="314" r="14" fill="#6D4AFF"/>
+    <path d="M208 410c60-42 123-42 188 0" fill="#ffffff" stroke="#6D4AFF" stroke-width="8"/>
+    <path d="M396 410c43-24 80-23 115 0" fill="#ffffff" stroke="#6D4AFF" stroke-width="8"/>
+  </g>
+  <g>
+    <path d="M66 392c0-42 38-70 78-54-28 10-39 30-35 60z" fill="#20b486"/>
+    <path d="M93 402c-4-45 22-74 62-82-16 25-17 53-3 83z" fill="#47d6a7"/>
+    <rect x="76" y="398" width="80" height="44" rx="10" fill="#ffffff"/>
+  </g>
+  <g>
+    <rect x="468" y="290" width="102" height="26" rx="7" fill="#ffb454"/>
+    <rect x="452" y="318" width="124" height="28" rx="7" fill="#6D4AFF"/>
+    <rect x="472" y="348" width="94" height="28" rx="7" fill="#5fd4c7"/>
+    <rect x="448" y="378" width="124" height="30" rx="7" fill="#ffffff"/>
+  </g>
+  <circle cx="160" cy="74" r="9" fill="#bfb5ff"/>
+  <circle cx="511" cy="92" r="11" fill="#d6d0ff"/>
+  <circle cx="528" cy="242" r="7" fill="#bfb5ff"/>
+</svg>
